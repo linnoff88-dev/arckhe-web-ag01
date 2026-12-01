@@ -126,7 +126,7 @@ CREATE POLICY "Allow all" ON user_dashboard FOR ALL USING (true);
 ## Estrutura do Projeto
 
 ```
-web-AG01/
+arckhe-web-ag01/
 â”œâ”€â”€ components/          # Componentes React
 â”‚   â”œâ”€â”€ Navbar.tsx       # Navegacao
 â”‚   â”œâ”€â”€ Hero.tsx         # Secao principal
