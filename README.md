@@ -1,14 +1,16 @@
-# ARCKHÉ AI
+[![arckhe-web-ag01 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-web-ag01/)
+
+# ARCKHÉ AI.Club
 
 Plataforma educacional focada em **Inteligencia Artificial** e **Robotica**. Preparamos voce para as profissoes do futuro com metodologia pratica, jogos educativos e comunidade ativa.
 
 ## Sobre o Projeto
 
-O ARCKHÉ AI e uma plataforma que oferece:
+O ARCKHÉ AI.Club e uma plataforma que oferece:
 
 - **Aprendizado Acelerado** - Metodologia que combina teoria e pratica
-- **Jogos Educativos (EAI)** - Aprenda IA de forma divertida em eai.ARCKHÉ AI
-- **Comunidade ARCKHÉ.VIP** - Networking e troca de experiencias no Telegram
+- **Jogos Educativos (EAI)** - Aprenda IA de forma divertida em eai.https://linnoff88-dev.github.io/arckhe-web-ag01
+- **Comunidade ARCKHÉ AI.VIP** - Networking e troca de experiencias no Telegram
 - **Mentorias Exclusivas** - Acompanhamento personalizado com especialistas
 - **Certificados** - Reconhecimento oficial de conclusao
 
@@ -126,24 +128,24 @@ CREATE POLICY "Allow all" ON user_dashboard FOR ALL USING (true);
 ## Estrutura do Projeto
 
 ```
-arckhe-web-ag01/
-â”œâ”€â”€ components/          # Componentes React
-â”‚   â”œâ”€â”€ Navbar.tsx       # Navegacao
-â”‚   â”œâ”€â”€ Hero.tsx         # Secao principal
-â”‚   â”œâ”€â”€ Features.tsx     # Metodologia ARCKHÉ
-â”‚   â”œâ”€â”€ Pricing.tsx      # Planos e precos
-â”‚   â”œâ”€â”€ Testimonials.tsx # Depoimentos
-â”‚   â”œâ”€â”€ AuditTool.tsx    # Diagnostico IA
-â”‚   â”œâ”€â”€ AuthForm.tsx     # Login/Cadastro
-â”‚   â”œâ”€â”€ Dashboard.tsx    # Painel do usuario
-â”‚   â””â”€â”€ Footer.tsx       # Rodape
-â”œâ”€â”€ services/
-â”‚   â””â”€â”€ geminiService.ts # Integracao Google AI (demo)
-â”œâ”€â”€ lib/
-â”‚   â””â”€â”€ supabase.ts      # Cliente Supabase (opcional)
-â”œâ”€â”€ App.tsx              # Componente principal
-â”œâ”€â”€ index.tsx            # Entrada da aplicacao
-â””â”€â”€ index.html           # HTML base
+web-AG01/
+├── components/          # Componentes React
+│   ├── Navbar.tsx       # Navegacao
+│   ├── Hero.tsx         # Secao principal
+│   ├── Features.tsx     # Metodologia ARCKHÉ AI
+│   ├── Pricing.tsx      # Planos e precos
+│   ├── Testimonials.tsx # Depoimentos
+│   ├── AuditTool.tsx    # Diagnostico IA
+│   ├── AuthForm.tsx     # Login/Cadastro
+│   ├── Dashboard.tsx    # Painel do usuario
+│   └── Footer.tsx       # Rodape
+├── services/
+│   └── geminiService.ts # Integracao Google AI (demo)
+├── lib/
+│   └── supabase.ts      # Cliente Supabase (opcional)
+├── App.tsx              # Componente principal
+├── index.tsx            # Entrada da aplicacao
+└── index.html           # HTML base
 ```
 
 ## Stack Tecnologica
@@ -161,8 +163,8 @@ arckhe-web-ag01/
 ## Links Uteis
 
 - **Site:** https://web-ag01.vercel.app/
-- **EAI Games:** https://eai.ARCKHÉ AI
-- **ARCKHÉ.VIP:** Comunidade no Telegram
+- **EAI Games:** https://eai.https://linnoff88-dev.github.io/arckhe-web-ag01
+- **ARCKHÉ AI.VIP:** Comunidade no Telegram
 - **Repositorio:** https://github.com/linnoff88-dev/web-AG01
 
 ## Contribuicao
@@ -180,7 +182,3 @@ MIT
 ---
 
 Feito com dedicacao para o futuro da educacao em IA e Robotica.
-
----
-
-Projeto  - ARCKHÉe
