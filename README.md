@@ -1,12 +1,12 @@
 [![arckhe-web-ag01 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-web-ag01/)
 
-# ARCKHÉ AI.Club
+# ARCKHÉ AI
 
 Plataforma educacional focada em **Inteligencia Artificial** e **Robotica**. Preparamos voce para as profissoes do futuro com metodologia pratica, jogos educativos e comunidade ativa.
 
 ## Sobre o Projeto
 
-O ARCKHÉ AI.Club e uma plataforma que oferece:
+O ARCKHÉ AI e uma plataforma que oferece:
 
 - **Aprendizado Acelerado** - Metodologia que combina teoria e pratica
 - **Jogos Educativos (EAI)** - Aprenda IA de forma divertida em eai.https://linnoff88-dev.github.io/arckhe-web-ag01
