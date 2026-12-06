@@ -1,4 +1,4 @@
-[![arckhe-web-ag01 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-web-ag01/)
+[![arckhe-web-ag01 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-web-ag01/guia/)
 
 # ARCKHÉ AI
 
@@ -9,7 +9,7 @@ Plataforma educacional focada em **Inteligencia Artificial** e **Robotica**. Pre
 O ARCKHÉ AI e uma plataforma que oferece:
 
 - **Aprendizado Acelerado** - Metodologia que combina teoria e pratica
-- **Jogos Educativos (EAI)** - Aprenda IA de forma divertida em eai.https://linnoff88-dev.github.io/arckhe-web-ag01
+- **Jogos Educativos (EAI)** - Aprenda IA de forma divertida em eai.https://linnoff88-dev.github.io/arckhe-web-ag01/guia/
 - **Comunidade ARCKHÉ AI.VIP** - Networking e troca de experiencias no Telegram
 - **Mentorias Exclusivas** - Acompanhamento personalizado com especialistas
 - **Certificados** - Reconhecimento oficial de conclusao
@@ -163,7 +163,7 @@ web-AG01/
 ## Links Uteis
 
 - **Site:** https://web-ag01.vercel.app/
-- **EAI Games:** https://eai.https://linnoff88-dev.github.io/arckhe-web-ag01
+- **EAI Games:** https://linnoff88-dev.github.io/arckhe-web-ag01/guia/
 - **ARCKHÉ AI.VIP:** Comunidade no Telegram
 - **Repositorio:** https://github.com/linnoff88-dev/web-AG01
 
